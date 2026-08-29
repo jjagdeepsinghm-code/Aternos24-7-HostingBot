@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "bot67",
   "bot-account": {
-    "username": "YourBotUsername",
-    "password": "",
+    "username": "bot67",
+    "password": "botserver",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "searmocha-8XAK.aternos.me:21594",
+    "port": 21594,
     "version": "",
     "try-creative": false
   },
