@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "searmocha-8XAK.aternos.me:21594",
+    "ip": "searmocha-8XAK.aternos.me",
     "port": 21594,
     "version": "",
     "try-creative": false
