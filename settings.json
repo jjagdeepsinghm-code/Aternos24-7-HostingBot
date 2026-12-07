@@ -1,13 +1,13 @@
 {
-  "name": "bot67",
+  "name": "SENSI",
   "bot-account": {
-    "username": "bot67",
+    "username": "SENSI",
     "password": "botserver",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
-    "ip": "searmocha-8XAK.aternos.me",
-    "port": 21594,
+    "ip": "searr.minefort.com",
+    "port": 19132,
     "version": "",
     "try-creative": false
   },
@@ -31,8 +31,8 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "I like to play Minecraft!"
+        "",
+        ""
       ]
     },
     "chat-log": true,
@@ -41,9 +41,9 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": true,
+    "enabled": false,
     "circle-walk": {
-      "enabled": true,
+      "enabled": false,
       "radius": 4,
       "speed": 3000
     },
